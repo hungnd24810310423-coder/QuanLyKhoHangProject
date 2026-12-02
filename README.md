@@ -1,4 +1,4 @@
-# PHẦN MỀM QUẢN LÝ KHO HÀNG – CHƯƠNG 4
+# PHẦN MỀM QUẢN LÝ KHO HÀNG 
 
 Bộ mã nguồn C# Windows Forms + SQL Server được làm mới từ đầu. Dự án sử dụng mô hình 3 lớp DTO – BUS – DAL, giao diện tạo bằng code (không cần kéo thả Designer).
 
